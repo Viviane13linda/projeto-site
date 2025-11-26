@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SaborFácil - Página Inicial</title>
+    <link href="src\Images\Design sem nomcsdcvfe.png" rel="icon">
+    <link rel="stylesheet" href="STYLES.css">
+</head>
+<body class="Corpo">
+    <div class="ajust-position-tittle">
+        <li>
+            <h1><a href="INDEX.html" class="tittle-site">SaborFácil</a></h1>
+        </li>
+    </div>
+    <nav class="DirectoriosGeneral">
+        <ul>
+            <div class="conjunt-directorios">
+                <div class="personalize-position-input-text">
+                    <li>
+                        <div class="personalize-input">
+                            <img src="src\Images\lupa.png" alt="Ícone-searsh" class="image-input-text">
+                            <div class="ajusta-position-input-2" id="barraPesquisa">
+                                <input type="text"
+                                    placeholder="Pesquisar"
+                                    class="input-text" 
+                                >
+                            </div>
+                        </div>
+                    </li>
+                </div>
+                <div class="ajust-position-diretorios">
+                    <li>
+                        <a href="INDEX.html" class="directorios-links-menu-top ajust-position ajust-position moviment-start"><strong>Início</strong></a>
+                    </li>
+                    <li>
+                        <a href="Diretórios/Cardapio.html" class="directorios-links-menu-top ajust-position"><strong>Cardápio</strong></a>
+                    </li>
+                    <li class="dropdown-pratos">
+                        <a href="" class="directorios-links-menu-top ajust-position"><strong>Pratos</strong>
+                            <!--Div que vai guardar os diretórios ao clicar no link pratos.-->
+                            <div class="dropdows-menu">
+                                <a href="Diretórios/PratosProntos.html" class="directorios-links-menu-top personalize-position-unity1">Pratos Prontos</a>
+                                <a href="Diretórios/EditarPrato.html" class="directorios-links-menu-top personalize-position-unity2">Criar Prato</a>
+                            </div>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="Diretórios/Carrinho.html" class="directorios-links-menu-top ajust-position"><strong>Carrinho</strong>
+                            <img src="src\Images\rb_82226.png" alt="Car-Image" class="car-image">
+                        </a>
+                    </li>
+                    <li class="dropdown-perfil-li">
+                        <a href="">
+                            <img src="src\Images\3.png" alt="Perfil-image" class="perfil-image">
+                            <!--Div que vai guardar os diretórios ao clicar no link Perfil.-->
+                            <div class="personaliza-position-dropdown">
+                                <div class="dropdows-menu">
+                                    <a href="Diretórios/Perfil.html" class="directorios-links-menu-top personalize-position-unity1">Ver Perfil</a>
+                                    <a href="Diretórios/Configuracoes.html" class="directorios-links-menu-top personalize-position-unity1 ajust-p">Configurações</a>
+                                    <a href="" class="directorios-links-menu-top personalize-position-unity2">Sair</a>
+                                </div>
+                            </div>
+                        </a>
+                    </li>
+                </div>
+            </div>
+        </ul>
+    </nav>
+    <div class="personalize-buttom-cadastrer">
+        <button class="personalize-buttom-cadastrer2">Cadastrar-se</button>
+    </div>
+    <h2 class="text-introduction">Seu Pedido do jeitinho que você quiser</h2>
+    <div class="container-cadastro">
+        <ul class="ajust-position-container-cadastro">
+            <div class="ajust-fechar">
+                <h3 class="tittle-cadastro">Cadastre - se</h3>
+                <button class="buttom-fechar">X</button>
+            </div>
+            <form>
+                <dt class="element-cadastro">
+                    <label for="input-name" class="label-cadastro">Nome de Usuário*</label>
+                    <div class="personalize-input-pratos personalize-input-input">
+                        <input 
+                            type="text"
+                            placeholder="Nome de Usuário"
+                            name="input-name"
+                            required
+                            class="input-text-pratos-edit input-ajust-input"
+                        >
+                    </div>
+                </dt>
+                <dt class="element-cadastro">
+                    <label for="input-name2" class="label-cadastro">Email*</label>
+                    <div class="personalize-input-pratos personalize-input-input">
+                        <input 
+                            type="email"
+                            placeholder="Digite seu email"
+                            name="input-name2"
+                            required
+                            class="input-text-pratos-edit input-ajust-input"
+                        >
+                    </div>
+                </dt>
+
+                <dt class="element-cadastro">
+                    <label for="input-name3" class="label-cadastro">Crie uma Senha*</label>
+                    <div class="personalize-input-pratos personalize-input-input">
+                        <input 
+                            type="password"
+                            placeholder="Digite a senha"
+                            name="input-name3"
+                            required
+                            class="input-text-pratos-edit input-ajust-input"
+                        >
+                    </div>
+                </dt>
+
+                <dt class="element-cadastro">
+                    <label for="input-name4" class="label-cadastro">Data de Nascimento*</label>
+                    <div class="personalize-input-pratos personalize-input-input">
+                        <input 
+                            type="date"
+                            placeholder="Sua Data de Nascimento"
+                            name="input-name4"
+                            required
+                            class="input-text-pratos-edit input-ajust-input"
+                        >
+                    </div>
+                    <dt>
+                        <button type="submit" class="buttom-add-car-pratos EnviarRelatorio">Enviar</button>
+                    </dt>
+                </dt>
+            </form>
+        </ul>
+    </div>
+    <div class="TotalContent">
+        <h3 class="tittle-sections">PRINCIPAIS DESTAQUES</h3>
+        <div class="delimited-content">
+            <div class="pizza-1">
+                <img src="src\Images\17.png" alt="pizza-pepperoni" class="image-pizza-section">
+                <div class="new-layput">
+                    <h3 class="preco-padrao"><del>R$ 72,88</del></h3>
+                    <h3 class="tittle-section-p">Pizza de Pepperoni</h3>
+                    <h3 class="preco-pizza-section">R$ 52,90</h3>
+                    <button onclick="adicionarAoCarrinho('pizza-pepperoni', 72,88)" class="buttom-add-car buttom-add-car-mobile">Adicionar ao Carrinho</button>
+                </div>
+            </div>
+            <div class="pizza-1">
+                <img src="src\Images\SaborFaaácil.png" alt="Hamburguer-picanha" class="image-pizza-section">
+                <div class="new-layput">
+                    <h3 class="preco-padrao"><del>R$ 61,50</del></h3>
+                    <h3 class="tittle-section-p">Hambúrguer Sabor Picanha</h3>
+                    <h3 class="preco-pizza-section">R$ 48,50</h3>
+                    <button onclick="adicionarAoCarrinho('Hamburguer-picanha', 61,50)" class="buttom-add-car">Adicionar ao Carrinho</button>
+                </div>
+            </div>
+            <div class="pizza-1">
+                <img src="src\Images\SaboaaaarFácil.png" alt="XItaliano" class="image-pizza-section">
+                <div class="new-layput">
+                    <h3 class="preco-padrao"><del>R$ 29,99</del></h3>
+                    <h3 class="tittle-section-p">X - Italiano</h3>
+                    <h3 class="preco-pizza-section">R$ 19,99</h3>
+                    <button onclick="adicionarAoCarrinho('XItaliano', 19,99)" class="buttom-add-car">Adicionar ao Carrinho</button>
+                </div>
+            </div>
+
+            <div class="pizza-1" data-name="Guaraná">
+                <img src="/src/Images/Guaraná.png" alt="Guaraná" class="image-pizza-section ajust-ccc coca-cola-personal">
+                <div class="new-layput">
+                    <h3 class="preco-padrao"><del>R$ 20,00</del></h3>
+                    <h3 class="tittle-section-p">Guaraná</h3>
+                    <h3 class="preco-pizza-section">R$ 10,00</h3>
+                    <button onclick="adicionarAoCarrinho('Guaraná', 10)" class="buttom-add-car">Adicionar ao Carrinho</button>
+                </div>
+            </div>
+        </div>      
+        <!--Personalização de layout-->
+        <div class="personalize-layout pizza-personal">
+            <img src="src\Images\Portuguesa.png" alt="portuguese-pizza-image" class="image-pizza-portuguesa">
+            <h3 class="tittle-section-personalize-p">Portuguesa</h3>
+            <p class="description">Já experimentou nossa pizza portuguesa? Se não, vem já provar essa delícia e se encantar com a melhor da região!</p>
+            <h3 class="preco-section-pp">R$ 32,90</h3>
+            <button onclick="adicionarAoCarrinho('portuguese-pizza-image', 32,90)" class="buttom-add-car buttom-add-car-personalize">Adicionar ao Carrinho</button>
+        </div>
+        <!--Divs que só existem na versão mobile-->
+        <div class="pizza-1 pizza-1-1">
+            <img src="/src/Images/Portuguesa.png" alt="XItaliano" class="image-pizza-section">
+            <div class="new-layput">
+                <h3 class="preco-padrao"><del>R$ 50,00</del></h3>
+                <h3 class="tittle-section-p">Portuguesa</h3>
+                <h3 class="preco-pizza-section">R$ 32,90</h3>
+                <button onclick="adicionarAoCarrinho('Portuguesa', 32,90)" class="buttom-add-car">Adicionar ao Carrinho</button>
+            </div>
+        </div>
+
+        <div class="pizza-1 pizza-1-1">
+            <img src="/src/Images/Coca-cola.png" alt="XItaliano" class="image-pizza-section coca-cola-personal">
+            <div class="new-layput">
+                <h3 class="preco-padrao"><del>R$ 20,00</del></h3>
+                <h3 class="tittle-section-p">Coca-Cola</h3>
+                <h3 class="preco-pizza-section">R$ 12,00</h3>
+                <button onclick="adicionarAoCarrinho('Coca-cola', 12)" class="buttom-add-car">Adicionar ao Carrinho</button>
+            </div>
+        </div> 
+    <!---->
+
+        <div class="personalize-layout personalize-layout-cc pizza-personal">
+            <img src="src\Images\Coca-cola.png" alt="coca-cola" class="image-pizza-portuguesa image-ajust-cc">
+            <h3 class="tittle-section-personalize-p tittle-ajust">Coca-Cola Retornável</h3>
+            <p class="description description-ajust-cc">Aproveite e leve também o melhor acompanhamento, ideal para qualquer ocasião e oferecendo uma sabor único e inexplicável.</p>
+            <div class="ajust-div-position-cc">
+                <h3 class="preco-section-pp ajust-position-preco-cc">R$ 12,00</h3>
+            </div>
+            <button onclick="adicionarAoCarrinho('coca-cola', 12)" class="buttom-add-car buttom-add-car-personalize buttom-ajust-cc">Adicionar ao Carrinho</button>
+        </div>
+    </div>
+    <footer>
+        <div class="principal-footer">
+            <div class="left-side-footer">
+                <img src="src\Images\Design sem nomcsdcvfe.png" alt="Image-Logo_rodapé" class="image-logo-rodape">
+                <h3>SaborFácil ©</h3>
+                <p>
+                    SaborFácil é um restaurante acolhedor que oferece uma culinária 
+                    diversificada e deliciosa a preços justos. Com um cardápio variado, que 
+                    vai de pratos clássicos brasileiros a opções internacionais com um toque moderno, 
+                    o SaborFácil preza pela praticidade e agilidade no atendimento, sem 
+                    abrir mão da qualidade e do sabor dos ingredientes frescos.  
+                </p>
+            </div>
+            <ul class="right-side-footer">
+                <dt><a href="/INDEX.html">Início</a></dt>
+                <dt><a href="/Diretórios/Cardapio.html">Cardápio</a></dt>
+                <dt><a href="/Diretórios/PratosProntos.html">Pratos Prontos</a></dt>
+                <dt><a href="/Diretórios/EditarPrato.html">Criar Prato</a></dt>
+                <dt><a href="/Diretórios/Carrinho.html">Carrinho</a></dt>
+                <dt><a href="/Diretórios/Perfil.html">Ver Perfil</a></dt>
+                <dt><a href="/Diretórios/Configuracoes.html">Configurações</a></dt>
+            </ul>
+            <ul class="right-side-footer">
+                <dt><a href="">Sobre Nós</a></dt>
+                <dt><a href="">Feedback</a></dt>
+                <dt><a href="">Perguntas Frequentes</a></dt>
+                <dt><a href="">Termos de Uso</a></dt>
+                <dt><a href="">Política de Privacidade</a></dt>
+            </ul>
+            <ul class="right-side-footer">
+                <dt><a href="">Segurança</a></dt>
+                <dt><a href="">Acessibilidade</a></dt>
+                <dt><a href="">Trabalhe Conosco</a></dt>
+            </ul>
+            <ul class="Redes-sociais-directorios">
+                <dt><a href="https://www.instagram.com/"><img src="/src/Images/Instagram_icon.png" alt="Instagram icon" class="redes-sociais-icons instagram-mobile"></a></dt>
+                <dt><a href="https://x.com/?lang=pt"><img src="/src/Images/X_logo_2023.svg.png" alt="X icon" class="redes-sociais-icons"></a></dt>
+                <dt><a href="https://www.whatsapp.com/?lang=pt_BR"><img src="/src/Images/WhatsApp.svg.png" alt="WhatsApp icon" class="redes-sociais-icons"></a></dt>
+                <dt><a href="https://workspace.google.com/intl/pt-BR/gmail/"><img src="/src/Images/Gmail_icon_(2020).svg.png" alt="Gmail icon" class="redes-sociais-icons personal-footer-aa"></a></dt>
+            </ul>
+        </div>
+    </footer>
+    <script src="/script-index.js"></script>
+    <script src="/Diretórios/script-carrinho.js"></script>
+</body>
+</html>

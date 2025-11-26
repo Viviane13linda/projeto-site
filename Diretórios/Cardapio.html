@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cardápio - SaborFácil</title>
+    <link rel="stylesheet" href="\STYLES.css">
+    <link href="\src\Images\Design sem nomcsdcvfe.png" rel="icon">
+    <script src="Cardapio.js"></script>
+</head>
+<body class="Corpo">
+    <div class="ajust-position-tittle">
+        <li>
+            <h1><a href="INDEX.html" class="tittle-site">SaborFácil</a></h1>
+        </li>
+    </div>
+    <nav class="DirectoriosGeneral">
+        <ul>
+            <div class="conjunt-directorios">
+                <div class="personalize-position-input-text">
+                    <li>
+                        <div class="personalize-input">
+                            <img src="\src\Images\lupa.png" alt="Ícone-searsh" class="image-input-text">
+                            <div class="ajusta-position-input-2">
+                                <input id="searchInput" type="text" placeholder="Pesquisar" class="input-text">
+                            </div>
+                        </div>
+                    </li>
+                </div>
+                <div class="ajust-position-diretorios conjunt-diretorios-mobile">
+                    <li>
+                        <a href="/INDEX.html" class="directorios-links-menu-top ajust-position ajust-position-mobile"><strong>Início</strong></a>
+                    </li>
+                    <li>
+                        <a href="/Diretórios/Cardapio.html" class="directorios-links-menu-top ajust-position"><strong>Cardápio</strong></a>
+                    </li>
+                    <li class="dropdown-pratos">
+                        <a href="" class="directorios-links-menu-top ajust-position"><strong>Pratos</strong>
+                            <!--Div que vai guardar os diretórios ao clicar no link pratos.-->
+                            <div class="dropdows-menu">
+                                <a href="/Diretórios/PratosProntos.html" class="directorios-links-menu-top personalize-position-unity1">Pratos Prontos</a>
+                                <a href="/Diretórios/EditarPrato.html" class="directorios-links-menu-top personalize-position-unity2">Criar Prato</a>
+                            </div>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="/Diretórios/Carrinho.html" class="directorios-links-menu-top ajust-position"><strong>Carrinho</strong>
+                            <img src="/src/Images/rb_82226.png" alt="Car-Image" class="car-image">
+                        </a>
+                    </li>
+                    <li class="dropdown-perfil-li">
+                        <a href="">
+                            <img src="/src/Images/3.png" alt="Perfil-image" class="perfil-image">
+                            <!--Div que vai guardar os diretórios ao clicar no link Perfil.-->
+                            <div class="personaliza-position-dropdown">
+                                <div class="dropdows-menu">
+                                    <a href="/Diretórios/Perfil.html" class="directorios-links-menu-top personalize-position-unity1">Ver Perfil</a>
+                                    <a href="/Diretórios/Configuracoes.html" class="directorios-links-menu-top personalize-position-unity1 ajust-p">Configurações</a>
+                                    <a href="" class="directorios-links-menu-top personalize-position-unity2">Sair</a>
+                                </div>
+                            </div>
+                        </a>
+                    </li>
+                </div>
+            </div>
+        </ul>
+    </nav>
+    <h2 class="text-introduction">Vem ver o que a Gente Tem</h2>
+    <div class="TotalContent">
+        <h3 class="tittle-sections">CARDÁPIO COMPLETO</h3>
+        <div class="delimited-content">
+            <div class="pizza-1" data-name="Pizza de Pepperoni">
+                <img src="\src\Images\17.png" alt="pizza-pepperoni" class="image-pizza-section">
+                <div class="new-layput">
+                    <h3 class="preco-padrao"><del>R$ 72,88</del></h3>
+                    <h3 class="tittle-section-p">Pizza de Pepperoni</h3>
+                    <h3 class="preco-pizza-section">R$ 52,90</h3>
+                    <button onclick="adicionarAoCarrinho('pizza-pepperoni', 52,90)" class="buttom-add-car">Adicionar ao Carrinho</button>
+                </div>
+            </div>
+            <div class="pizza-1" data-name="Hambúrguer Sabor Picanha">
+                <img src="/src/Images/SaborFaaácil.png" alt="Hambúrguer Sabor Picanha" class="image-pizza-section">
+                <div class="new-layput">
+                    <h3 class="preco-padrao"><del>R$ 61,50</del></h3>
+                    <h3 class="tittle-section-p">Hambúrguer Sabor Picanha</h3>
+                    <h3 class="preco-pizza-section">R$ 48,50</h3>
+                    <button onclick="adicionarAoCarrinho('Hambúrguer Sabor Picanha', 48,50)" class="buttom-add-car">Adicionar ao Carrinho</button>
+                </div>
+            </div>
+            <div class="pizza-1" data-name="X - Italiano">
+                <img src="/src/Images/SaboaaaarFácil.png" alt="X - italiano" class="image-pizza-section">
+                <div class="new-layput">
+                    <h3 class="preco-padrao"><del>R$ 29,99</del></h3>
+                    <h3 class="tittle-section-p">X - Italiano</h3>
+                    <h3 class="preco-pizza-section">R$ 19,99</h3>
+                    <button onclick="adicionarAoCarrinho('X - italiano', 19,99)" class="buttom-add-car">Adicionar ao Carrinho</button>
+                </div>
+            </div>
+
+            <div class="pizza-1" data-name="Frango & Catupiry">
+                <img src="/src/Images/frango com catupiry.png" alt="Frango & Catupiry" class="image-pizza-section">
+                <div class="new-layput">
+                    <h3 class="preco-padrao"><del>R$ 99,99</del></h3>
+                    <h3 class="tittle-section-p">Frango & Catupiry</h3>
+                    <h3 class="preco-pizza-section">R$ 49,99</h3>
+                    <button onclick="adicionarAoCarrinho('Frango & Catupiry', 49,99)" class="buttom-add-car">Adicionar ao Carrinho</button>
+                </div>
+            </div>
+        </div>
+        <div class="delimited-content">
+            
+            <div class="pizza-1" data-name="Romeu & Julieta">
+                <img src="/src/Images/RomeuEJulieta.png" alt="Romeu & Julieta" class="image-pizza-section">
+                <div class="new-layput">
+                    <h3 class="preco-padrao"><del>R$ 125,00</del></h3>
+                    <h3 class="tittle-section-p">Romeu & Julieta</h3>
+                    <h3 class="preco-pizza-section">R$ 62,50</h3>
+                    <button onclick="adicionarAoCarrinho('Romeu & Julieta', 62,50)" class="buttom-add-car">Adicionar ao Carrinho</button>
+                </div>
+            </div>
+            <div class="pizza-1" data-name="Abobrinha com Alho">
+                <img src="/src/Images/Abobrinhacomalho.png" alt="Abobrinha com Alho" class="image-pizza-section">
+                <div class="new-layput">
+                    <h3 class="preco-padrao"><del>R$ 89,99</del></h3>
+                    <h3 class="tittle-section-p">Abobrinha com Alho</h3>
+                    <h3 class="preco-pizza-section">R$ 44,99</h3>
+                    <button onclick="adicionarAoCarrinho('Abobrinha com Alho', 44,99)" class="buttom-add-car">Adicionar ao Carrinho</button>
+                </div>
+            </div>
+
+            <div class="pizza-1" data-name="Hambúrguer de Frango">
+                <img src="/src/Images/Frango.png" alt="Hambúrguer de Frango" class="image-pizza-section">
+                <div class="new-layput">
+                    <h3 class="preco-padrao"><del>R$ 38,00</del></h3>
+                    <h3 class="tittle-section-p">Hambúrguer de Frango</h3>
+                    <h3 class="preco-pizza-section">R$ 18,99</h3>
+                    <button onclick="adicionarAoCarrinho('Hambúrguer de Frango', 18,99)" class="buttom-add-car">Adicionar ao Carrinho</button>
+                </div>
+            </div>
+
+            <div class="pizza-1" data-name="Hambúrguer Vegetariano">
+                <img src="/src/Images/HamburguerVegetariano.png" alt="Hambúrguer Vegetariano" class="image-pizza-section">
+                <div class="new-layput">
+                    <h3 class="preco-padrao"><del>R$ 48,00</del></h3>
+                    <h3 class="tittle-section-p">Hambúrguer Vegetariano</h3>
+                    <h3 class="preco-pizza-section">R$ 23,99</h3>
+                    <button onclick="adicionarAoCarrinho('Hambúrguer Vegetariano', 23,99)" class="buttom-add-car">Adicionar ao Carrinho</button>
+                </div>
+            </div>
+        </div>
+        <div class="delimited-content">
+            <div class="pizza-1" data-name="X - Triplo">
+                <img src="/src/Images/triplo.png" alt="X - Triplo" class="image-pizza-section">
+                <div class="new-layput">
+                    <h3 class="preco-padrao"><del>R$ 36,00</del></h3>
+                    <h3 class="tittle-section-p">X - Triplo</h3>
+                    <h3 class="preco-pizza-section">R$ 17,99</h3>
+                    <button onclick="adicionarAoCarrinho('X - Triplo', 17,99)" class="buttom-add-car">Adicionar ao Carrinho</button>
+                </div>
+            </div>
+
+            <div class="pizza-1" data-name="X - Salmão">
+                <img src="/src/Images/Salmao.png" alt="X - Salmão" class="image-pizza-section">
+                <div class="new-layput">
+                    <h3 class="preco-padrao"><del>R$ 45,80</del></h3>
+                    <h3 class="tittle-section-p">X - Salmão</h3>
+                    <h3 class="preco-pizza-section">R$ 22,90</h3>
+                    <button onclick="adicionarAoCarrinho('X - Salmão', 22,90)" class="buttom-add-car">Adicionar ao Carrinho</button>
+                </div>
+            </div>
+
+            <div class="pizza-1" data-name="X - Camarao">
+                <img src="/src/Images/Camarao.png" alt="X - Camarão" class="image-pizza-section">
+                <div class="new-layput">
+                    <h3 class="preco-padrao"><del>R$ 60,00</del></h3>
+                    <h3 class="tittle-section-p">X - Camarão</h3>
+                    <h3 class="preco-pizza-section">R$ 29,99</h3>
+                    <button onclick="adicionarAoCarrinho('X - Camarão', 29,99)" class="buttom-add-car">Adicionar ao Carrinho</button>
+                </div>
+            </div>
+
+            <div class="pizza-1" data-name="Batata Frita">
+                <img src="/src/Images/BatataFrita.png" alt="Batata Frita" class="image-pizza-section">
+                <div class="new-layput">
+                    <h3 class="preco-padrao"><del>R$ 39,99</del></h3>
+                    <h3 class="tittle-section-p">Batata Frita</h3>
+                    <h3 class="preco-pizza-section">R$ 19,00</h3>
+                    <button onclick="adicionarAoCarrinho('Batata Frita', 19)" class="buttom-add-car">Adicionar ao Carrinho</button>
+                </div>
+            </div>
+        </div>
+        <div class="delimited-content">
+            <div class="pizza-1" data-name="Pizza de Chocolate">
+                <img src="/src/Images/PizzaChocolate.png" alt="Pizza de Chocolate" class="image-pizza-section">
+                <div class="new-layput">
+                    <h3 class="preco-padrao"><del>R$ 99,99</del></h3>
+                    <h3 class="tittle-section-p">Pizza de Chocolate</h3>
+                    <h3 class="preco-pizza-section">R$ 49,99</h3>
+                    <button onclick="adicionarAoCarrinho('Pizza de Chocolate', 49,99)" class="buttom-add-car">Adicionar ao Carrinho</button>
+                </div>
+            </div>
+            <div class="pizza-1" data-name="Pizza de Morango">
+                <img src="/src/Images/PizzaMorango.png" alt="Pizza de Morango" class="image-pizza-section">
+                <div class="new-layput">
+                    <h3 class="preco-padrao"><del>R$ 145,99</del></h3>
+                    <h3 class="tittle-section-p">Pizza de Morango</h3>
+                    <h3 class="preco-pizza-section">R$ 72,99</h3>
+                    <button onclick="adicionarAoCarrinho('Pizza de Morango', 72,99)" class="buttom-add-car">Adicionar ao Carrinho</button>
+                </div>
+            </div>
+            
+            <div class="pizza-1" data-name="Pizza M&Me Pepperoni">
+                <img src="/src/Images/PizzaM&M.png" alt="Pizza M&M" class="image-pizza-section">
+                <div class="new-layput">
+                    <h3 class="preco-padrao"><del>R$ 96,80</del></h3>
+                    <h3 class="tittle-section-p">Pizza M&M</h3>
+                    <h3 class="preco-pizza-section">R$ 48,99</h3>
+                    <button onclick="adicionarAoCarrinho('Pizza M&M', 48,99)" class="buttom-add-car">Adicionar ao Carrinho</button>
+                </div>
+            </div>
+
+            <div class="pizza-1" data-name="Pizza de Nutella">
+                <img src="/src/Images/PizzaNutella.png" alt="Pizza de Nutella" class="image-pizza-section">
+                <div class="new-layput">
+                    <h3 class="preco-padrao"><del>R$ 80,00</del></h3>
+                    <h3 class="tittle-section-p">Pizza de Nutella</h3>
+                    <h3 class="preco-pizza-section">R$ 40,00</h3>
+                    <button onclick="adicionarAoCarrinho('Pizza de Nutella', 40)" class="buttom-add-car">Adicionar ao Carrinho</button>
+                </div>
+            </div>
+        </div>
+        <div class="delimited-content">
+            <div class="pizza-1" data-name="Coca - Cola">
+                <img src="/src/Images/Coca-cola.png" alt="Coca - Cola" class="image-pizza-section ajust-ccc coca-cola-personal">
+                <div class="new-layput">
+                    <h3 class="preco-padrao"><del>R$ 24,00</del></h3>
+                    <h3 class="tittle-section-p">Coca - Cola</h3>
+                    <h3 class="preco-pizza-section">R$ 12,00</h3>
+                    <button onclick="adicionarAoCarrinho('Coca - Cola', 12)" class="buttom-add-car">Adicionar ao Carrinho</button>
+                </div>
+            </div>
+            <div class="pizza-1" data-name="Guaraná">
+                <img src="/src/Images/Guaraná.png" alt="Guaraná" class="image-pizza-section ajust-ccc coca-cola-personal">
+                <div class="new-layput">
+                    <h3 class="preco-padrao"><del>R$ 20,00</del></h3>
+                    <h3 class="tittle-section-p">Guaraná</h3>
+                    <h3 class="preco-pizza-section">R$ 10,00</h3>
+                    <button onclick="adicionarAoCarrinho('Guaraná', 10)" class="buttom-add-car">Adicionar ao Carrinho</button>
+                </div>
+            </div>
+
+            <div class="pizza-1" data-name="Fanta Laramja 2L">
+                <img src="/src/Images/FantaLaranja.png" alt="Fanta Laranja 2L" class="image-pizza-section ajust-ccc coca-cola-personal">
+                <div class="new-layput">
+                    <h3 class="preco-padrao"><del>R$ 20,00</del></h3>
+                    <h3 class="tittle-section-p">Fanta Laranja 2L</h3>
+                    <h3 class="preco-pizza-section">R$ 10,00</h3>
+                    <button onclick="adicionarAoCarrinho('Fanta Laranja 2L', 10)" class="buttom-add-car">Adicionar ao Carrinho</button>
+                </div>
+            </div>
+
+            <div class="pizza-1" data-name="Pepsi">
+                <img src="/src/Images/pepsi.png" alt="Pepsi" class="image-pizza-section ajust-ccc coca-cola-personal">
+                <div class="new-layput">
+                    <h3 class="preco-padrao"><del>R$ 20,00</del></h3>
+                    <h3 class="tittle-section-p">Pepsi</h3>
+                    <h3 class="preco-pizza-section">R$ 10,00</h3>
+                    <button onclick="adicionarAoCarrinho('Pepsi', 10)" class="buttom-add-car">Adicionar ao Carrinho</button>
+                </div>
+            </div>
+        </div>
+        <div class="delimited-content">
+            <div class="pizza-1" data-name="Fanta Uva">
+                <img src="/src/Images/FantaUva.png" alt="Fanta Uva" class="image-pizza-section ajust-ccc coca-cola-personal">
+                <div class="new-layput">
+                    <h3 class="preco-padrao"><del>R$ 20,00</del></h3>
+                    <h3 class="tittle-section-p">Fanta Uva 1,5L</h3>
+                    <h3 class="preco-pizza-section">R$ 10,00</h3>
+                    <button onclick="adicionarAoCarrinho('Fanta Uva', 10)" class="buttom-add-car">Adicionar ao Carrinho</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <footer>
+        <div class="principal-footer">
+            <div class="left-side-footer">
+                <img src="\src\Images\Design sem nomcsdcvfe.png" alt="Image-Logo_rodapé" class="image-logo-rodape">
+                <h3>SaborFácil ©</h3>
+                <p>
+                    SaborFácil é um restaurante acolhedor que oferece uma culinária 
+                    diversificada e deliciosa a preços justos. Com um cardápio variado, que 
+                    vai de pratos clássicos brasileiros a opções internacionais com um toque moderno, 
+                    o SaborFácil preza pela praticidade e agilidade no atendimento, sem 
+                    abrir mão da qualidade e do sabor dos ingredientes frescos.  
+                </p>
+            </div>
+            <ul class="right-side-footer">
+                <dt><a href="/INDEX.html">Início</a></dt>
+                <dt><a href="/Diretórios/Cardapio.html">Cardápio</a></dt>
+                <dt><a href="/Diretórios/PratosProntos.html">Pratos Prontos</a></dt>
+                <dt><a href="/Diretórios/EditarPrato.html">Criar Prato</a></dt>
+                <dt><a href="/Diretórios/Carrinho.html">Carrinho</a></dt>
+                <dt><a href="/Diretórios/Perfil.html">Ver Perfil</a></dt>
+                <dt><a href="/Diretórios/Configuracoes.html">Configurações</a></dt>
+            </ul>
+            <ul class="right-side-footer">
+                <dt><a href="">Sobre Nós</a></dt>
+                <dt><a href="">Feedback</a></dt>
+                <dt><a href="">Perguntas Frequentes</a></dt>
+                <dt><a href="">Termos de Uso</a></dt>
+                <dt><a href="">Política de Privacidade</a></dt>
+            </ul>
+            <ul class="right-side-footer">
+                <dt><a href="">Segurança</a></dt>
+                <dt><a href="">Acessibilidade</a></dt>
+                <dt><a href="">Trabalhe Conosco</a></dt>
+            </ul>
+            <ul class="Redes-sociais-directorios">
+                <dt><a href="https://www.instagram.com/"><img src="/src/Images/Instagram_icon.png" alt="Instagram icon" class="redes-sociais-icons"></a></dt>
+                <dt><a href="https://x.com/?lang=pt"><img src="/src/Images/X_logo_2023.svg.png" alt="X icon" class="redes-sociais-icons"></a></dt>
+                <dt><a href="https://www.whatsapp.com/?lang=pt_BR"><img src="/src/Images/WhatsApp.svg.png" alt="WhatsApp icon" class="redes-sociais-icons"></a></dt>
+                <dt><a href="https://workspace.google.com/intl/pt-BR/gmail/"><img src="/src/Images/Gmail_icon_(2020).svg.png" alt="Gmail icon" class="redes-sociais-icons"></a></dt>
+            </ul>
+        </div>
+    </footer>
+
+    
+    <script src="/Diretórios/script-carrinho.js"></script>
+    <script src="/script-index.js"></script>
+</body>
+</html>

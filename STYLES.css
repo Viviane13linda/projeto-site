@@ -1,0 +1,881 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /*Com o box-sizing, tudo que for aplicado ao objeto filho não vai transpassar (passar à frente) do objeto pai.*/
+} /*Define margem, padding e box sazing do documento inteiro, margem e padding como sendo 0, assim os itens ficarão grudados nos cantos da tela.S*/
+.Corpo {
+    background-image: url('https://static.vecteezy.com/ti/fotos-gratis/p2/2901896-fundo-de-textura-de-madeira-gratis-foto.jpg');
+}
+/*Menu superior*/
+.DirectoriosGeneral{
+    background-color: black;
+    padding-right: 40px;
+    padding-left: 40px;
+}
+nav li {
+    display: inline-block;
+}
+.directorios-links-menu-top{
+    text-decoration: none;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+}
+.conjunt-directorios{
+    text-align: end;
+    padding-top: 30px;
+    padding-bottom: 20px;
+}
+.ajust-position{
+    padding-right: 20px;
+}
+.ajust-position:hover{
+    color: red;
+    transition: 0.2s;
+}
+.dropdows-menu{/*Pega a div que guarda os sublinks.*/
+    position: absolute;
+    height: auto;
+    text-align: center;
+    background-color: white;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 2px 2px 2px #1C1C1C;
+    border: #363636;
+    display: none;
+}
+.dropdows-menu a{ /*O "a" depois do nome da class indica que eu estou trabalhando com os links que estão dentro da div dropdowns-menu.*/
+    display: block;
+    font-size: 18px;
+}
+.car-image{
+    width: 20px;
+    height: auto;
+}
+.personalize-position-unity2{
+    padding-top: 9px;
+    color: black;
+}
+.personalize-position-unity2:hover{
+    background-color: #DCDCDC;
+}
+.buttom-fechar{
+    width: 30px;
+    background-color: #a9a9a9;
+    border: none;
+    font-size: 12px;
+    border-radius:150px;
+}
+.buttom-fechar:hover{
+    background-color: #ccc;
+}
+.ajust-fechar{
+    display: flex;
+    flex-direction: row;
+    justify-content:space-between;
+    border-bottom: 1px solid #363636;
+    align-items: center;
+}
+.personalize-position-unity1{
+    border-bottom: 1px solid #1C1C1C;
+    padding-bottom: 10px;
+    color: black;
+}
+.personalize-position-unity1:hover{
+    background-color: #DCDCDC;
+}
+.dropdown-pratos:hover .dropdows-menu{ /*Hover significa quando o mouse passar por cima da li chamada dropdown, passar sobre, a ação vai ser realizada no dropdown-menu. É como se dropdown pegasse a li, depois quando o mouse passar por cima dela (hover) a ação da classe vai ser realizada no dropdown-menu, que fica depois do houver.*/
+    display: block;
+}
+/*Perfil*/
+.perfil-image{
+    width: 40px;
+    height: auto;
+    border-radius: 50%;
+}
+.dropdown-perfil-li:hover .dropdows-menu{
+    display: block;
+}
+.dropdown-perfil-li{
+    width: auto;
+    height: auto;
+    margin-left: -75px;
+}
+.personaliza-position-dropdown{
+   width: 120px;
+}
+.ajust-p{
+    padding-top: 9px;
+}
+/*Title site*/
+.tittle-site {
+    text-decoration: none;
+    color:antiquewhite;
+}
+.ajust-position-tittle{
+    text-align: center;
+    width: 100%;
+    background-color: #1C1C1C;
+    padding: 0;
+    margin: 0;
+    margin-top: -15px;
+}
+.ajust-position-tittle :hover{
+    padding-bottom: 1px;
+    transition: 0.3s;
+}
+/*Barra de pesquisa*/
+
+.personalize-input{
+    background-color: #363636;
+    width: 400px;
+    height: 40px;
+    padding: 10px;
+    border-radius: 80px;
+}
+.input-text{
+    background-color: #363636;
+    border: none;
+    width: 250px;
+    height: 30px;
+    margin-bottom: 10px;
+    color: antiquewhite;
+}
+.personalize-position-input-text{
+    text-align: start;
+    height: auto;
+    width: 400px;
+    margin-top: 14px;
+}
+.ajust-position-diretorios{
+    margin-top: -50px;
+}
+.image-input-text{
+    width: 35px;
+    height: auto;
+    margin-top: -7.5px;
+    margin-left: -6px;
+}
+.ajusta-position-input-2{
+    margin-top: -36px;
+    margin-left: 40px;
+}
+/*Conteúdo total*/
+
+.TotalContent{/*Importante*/
+    margin-right: 180px;
+    margin-left: 180px;
+    background-color: white;
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 3px 3px 3px black;
+    height:auto; /*Ajustar quando quiser incrementar mais coisas*/
+   
+}
+.delimited-content{
+    height: auto;
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+.tittle-sections{
+    font-size: 18px;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    border-bottom: 1px solid black;
+}
+.text-introduction{
+    text-align: center;
+    padding: 50px;
+    font-size: 50px;
+    color:aliceblue;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.image-pizza-section{
+    padding: 10px;
+    width: 259px;
+    height: 250px;
+    margin-bottom: 20px;
+    border-bottom: 1px solid #c2c1c1;
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+}
+.preco-pizza-section{
+    text-align: right;
+    margin-top: -23px;
+    width: auto;
+    font-family: Arial, Helvetica, sans-serifS;
+    color: red;
+    font-size: 15px;
+    margin-top: -17px;
+}
+.preco-padrao{
+    text-align: end;
+    margin-top: -25px;
+    font-size: 15px;
+    font-family: unset;
+    color: #363636;
+    font-size: 13px;
+}
+.pizza-1{
+    margin-top: 10px;
+    width: 260px;
+    height: 335px;
+    border: 1px solid #e1dfdf;
+    border-radius: 8px;
+}
+.pizza-1:hover{
+    background-color: 	#f1efef;
+    border-radius: 8px;
+    transition: 0.2s;
+}
+.buttom-add-car{
+    width: 259px;
+    height: 32px;
+    background-color: red;
+    color: white;
+    font-size: 18px;
+    border: none;
+    border-radius: 8px;
+    margin-top: 20px;
+    font-family: Arial, Helvetica, sans-serifS;
+}
+.buttom-add-car:hover{
+    height: 40px;
+    transition: 0.2s;
+}
+.tittle-section-p{
+    width: auto;
+    font-family: Arial, Helvetica, sans-serifS;
+    font-size: 14px;
+}   
+/*Pizza portuguesa layout personalizado*/
+.personalize-layout{
+    margin-top: 50px;
+}
+.image-pizza-portuguesa{
+    width: 480px;
+    height: auto;
+    float: right;
+    animation: rotater 3s  linear infinite;
+}
+.preco-section-pp{
+    font-size: 40px;
+    font-family: unset;
+    color: red;
+}
+.tittle-section-personalize-p .description{
+    float: left;
+}
+.tittle-section-personalize-p{
+    font-size: 82px;
+    padding-bottom: 20px;
+}
+.description{
+    font-size: 17px;
+    text-align: left;
+    padding-bottom: 100px;
+    width: 450px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.buttom-add-car-personalize{
+    width: 290px;
+    height: 60px;
+    font-size: 25px;
+}
+.buttom-add-car-personalize:hover{
+    box-shadow: 2px 2px 2px black;
+    height: 65px;
+}
+/*Coca cola*/
+.tittle-ajust{
+    float: right;
+    color: red;
+    font-size: 70px;
+    margin-bottom: 10px;
+}
+.image-ajust-cc{
+    float: left;
+    height: 450px;
+    width: auto;
+}
+.description-ajust-cc, .buttom-ajust-cc{
+    float: right;
+}
+.description-ajust-cc{
+    text-align: right;
+    padding-bottom: 0px;
+    margin-bottom: 10px;
+}
+.buttom-ajust-cc{
+    margin-top: 90px;
+    margin-left: 150px;
+}
+.buttom-ajust-cc:hover{
+    box-shadow: 2px 2px 2px red;
+}
+.personalize-layout-cc{
+    height: 500px;
+    margin-top: 100px;
+}
+.ajust-position-preco-cc{
+    margin-top: 120px;
+    text-align: right;
+    width: 230px;
+    height: 20px;
+    margin-left: 446px;
+}
+.ajust-div-position-cc{
+    float: right;
+    width: 110px;
+    height: 20px;
+    margin-right: 225px;
+    padding-top: 40px;
+    padding-left: 300px;
+    padding-bottom: 100px;
+    font-size: 50px;
+}
+@keyframes ratater{
+    0% {
+        transform: rotate(0deg);
+    }
+   
+    100%{
+        transform: rotate(180deg);
+    }
+}
+/*Ajustar coca cola do cardápio*/
+
+.ajust-ccc{
+    width: 100px;
+    margin-left: 80px;
+}
+/*Testar fundo de madeira*/
+
+/*Aditar prato section*/
+.total-div-editPrato{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+.editar-prato-section, .resultado-prato{
+    background-color: white;
+    width: 400px;
+    height: auto;
+    padding: 20px;
+    border-radius: 8px
+}
+.editar-prato-section{
+    margin-left: 355px;
+}
+.resultado-prato{
+    justify-content: end;
+    margin-right: 355px;
+}
+.image-edit-prato{
+    width: 120px;
+    height: auto;
+    justify-content: center;
+}
+.tittle-editPrato, .result-prato-edit{
+    border-bottom: 1px solid #363636;
+    padding-bottom: 8px;
+    margin-bottom: 8px;
+}
+.ajust-position-ep{
+    display: flex;
+    flex-direction: row;
+    margin-top: 16px;
+}
+.buttom-sub{    
+    margin-left: 222px;
+    width: 22px;
+    height: 22px;
+    border: none;
+    border-radius: 50%;
+    background-color: red;
+    color: white;
+    margin-right: 5px;
+}
+.buttom-sub:hover{
+    background-color: rgb(179, 4, 4);
+}
+.buttom-add:hover{
+    background-color: rgb(179, 4, 4);
+}
+.buttom-add{
+    width: 22px;
+    height: 22px;
+    border: none;
+    border-radius: 50%;
+    background-color: red;
+    color: white;
+    margin-left: 5px;
+}
+.buttom-sub-2{
+    margin-left: 260px;
+}
+.buttom-sub-3{
+    margin-left: 256px;
+}
+.buttom-sub-4{
+    margin-left: 254px;
+}
+.ajust-image-prato{
+    text-align: center;
+}
+.preco-edit-prato{
+    width: 200px;
+}
+.ajust-position-input-text-cep{
+    align-items: end;
+}
+.buttom-add-car-pratos{
+    width: 160px;
+    height: 35px;
+    background-color: red;
+    border: none;
+    color: white;
+    border-radius: 8px;
+}
+.buttom-add-car-pratos:hover{
+    box-shadow: 2px 2px 2px black;
+}
+.personalize-input-pratos{
+    background-color: #DCDCDC;
+    width: 160px;
+    height: 35px;
+    padding: 6px;
+    border-radius: 8px;
+}
+.input-text-pratos-edit{
+    background-color: #DCDCDC;
+    border: none;
+    color: black;
+    width: 130px;
+    height: 24px;
+}
+.personalize-input-pratos ::placeholder{
+    color: #3f3f3f;
+}
+.ajust-position-buttom-pratos{
+    text-align: end;
+}
+.form-pratos{
+    margin-top: 10px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+.buttom-sub-5{
+    margin-left: 259px;
+}
+.Total-content-ajust-pp{
+    height: auto;
+}
+/*Cadastro*/
+
+.ajust-position-container-cadastro{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    height: auto;
+    color: black;
+}
+.container-cadastro{
+    background-color: #a9a9a9;
+    margin-left: 600px;
+    margin-right: 600px;
+    margin-top: -150px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    padding: 10px;
+    width: auto;
+    position:absolute;
+    display: none; /*Tirar isso para permitir o aparecimento das outras divs que vão guardar as informações das comidas.*/
+}
+.element-cadastro{
+    width: auto;
+    text-align: start;
+    
+    padding-top: 10px;
+    padding-bottom: 20px;
+}
+.tittle-cadastro{
+    text-align: start;
+    padding-bottom: 10px;
+}
+.personalize-input-input{
+    width: 299px;
+    height: auto;
+}
+.input-ajust-input{
+    width: 280px;
+    color: black;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.label-cadastro{
+    margin-left: 5px;
+}
+.personal-input{
+    box-shadow: 2px 2px 2px black;
+}
+
+.personalize-buttom-cadastrer:hover {
+    background-color: #cd0303;
+}
+.personalize-buttom-cadastrer2:hover{
+    background-color: #cd0303;
+}
+.personalize-buttom-cadastrer2{
+    background-color: white;
+    color: #1C1C1C;
+    border: none;
+    height: 30px;
+    border-radius: 8px;
+    width: 80px;
+}
+.personalize-buttom-cadastrer{
+    width: 80px;
+    height: 30px;
+    border-radius: 8px;
+    display: block;
+    background-color: white;
+    margin-left: 8px;
+    margin-top: 8px;
+    display: flex;
+    justify-content: center;
+}
+.highlight {
+    border: 2px solid #ff0000;
+    background-color: #fff3f3;
+    border-radius: 8px;
+}
+/*Carrinho*/
+
+.total-content-2{
+    margin-top: 20px;
+}
+.image-pizza-pp{
+    width: 200px;
+    float: right;
+}
+.delimited-content-carrinho{
+    margin-top: 20px;
+    height: 240px;
+    border-bottom: 1px solid #363636;
+    padding: 10px; 
+}
+.ajust-elements-car{
+    display: flex;
+    flex-direction: row;
+}
+.cancel-car{
+    float: right;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    padding: 5px;
+    border: none;
+    background-color: white;
+}
+.cancel-car:hover{
+    background-color: #a9a9a9;
+}
+.excluir-do-car{
+    width: 20px;
+    height: auto;    
+}
+.item-carrinho {
+    border: 1px solid #ccc;
+    margin: 10px;
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+}
+.Total-content-personalize{
+    height: auto;
+}
+
+/*Rodapé*/
+/*Lado esquerdo*/
+.principal-footer{
+    background-color: #1C1C1C;
+    color: white;
+    padding: 20px;
+    display: flex;
+    flex-direction: row;
+    justify-content:space-between;
+    margin-top: 20px;
+}
+.image-logo-rodape{
+    width: 100px;
+    height: auto;
+    
+}
+.left-side-footer{
+    display: flex;
+    flex-direction: column;
+    border-right: 1px solid #1C1C1C;
+    
+}
+.left-side-footer p{
+    text-align: left;
+    width: 300px;
+    margin-top: 20px;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+/*Lado direito*/
+
+.right-side-footer{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    line-height: 30px;
+    margin-top: 60px;
+}
+.right-side-footer dt a{
+    color: #ccc;
+    text-decoration: none;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.right-side-footer dt a:hover{
+    opacity: 0.5;
+    transition: 0.2s;
+}
+.Redes-sociais-directorios{
+    display: flex;
+    flex-direction: row;
+    align-items: center;   
+}
+.redes-sociais-icons{
+    width: 35px;
+    height: auto;
+    margin-left: 20px;
+}
+.redes-sociais-icons:hover{
+    transition: 0.2s;
+    opacity: 0.5;
+}
+.pizza-1-1{
+    display: none;
+}
+
+/*Media Quer*/
+
+/*Barra de pesquisa*/
+@media (max-width: 600px){
+    
+    .personalize-input{
+        width: 250px;
+        height: 35px;
+    }
+    .ajusta-position-input-2{
+        width: 100px;
+        height: auto;
+        margin-top: -32px;
+    }
+    .personalize-position-input-text{
+        width: 250px;
+        margin-left: -30px;
+        margin-top: -20px;
+    }
+    .input-text{
+        width: 150px;
+        height: 30px;
+    }
+    .ajust-position-diretorios li a{
+        font-size: 15px;
+        text-align: center;
+        height: 20px;
+    }
+    .ajust-position-diretorios li{
+        height: 20px;
+    }
+    .ajust-position-diretorios{
+        display: flex;
+        justify-content: center;
+        margin-top: 20px;
+        background-color: #1C1C1C;
+        border-radius: 8px;
+        padding: 5px;
+        
+    }
+    .DirectoriosGeneral{
+        justify-content:space-around;
+        height: 100px;
+        
+    }
+    .car-image{
+        display: none;
+    }
+    .Corpo{
+        width: 100%;
+    }
+    .perfil-image{
+        width: 35px;
+        height: auto;
+        margin-top: -10px;
+    }
+    .image-input-text{
+        width: 30px;
+        height: auto;
+    }
+    .moviment-start{
+       margin-left: 50px;
+    
+    }
+    .dropdown-perfil-li{
+        margin-left: -50px;
+        width: 80px;
+        margin-top: -48px;
+    }
+    .personaliza-position-dropdown{
+        margin-top: 10px;
+        height: auto;
+    }
+    .personalize-buttom-cadastrer{
+        margin-top: 8px;
+        
+    }
+    .personalize-buttom-cadastrer2{
+        padding: 8px;
+        border-radius: 8px;
+        margin-left: 8px;
+        font-size: 13px;
+    }
+    .text-introduction{
+        font-size: 18px;
+        margin-top: -30px;
+    }
+
+    /*Conteúdo total*/
+
+    .TotalContent{
+        width: 350px;
+        margin-left: 28px;
+        margin-top: -30px;
+    }
+    .delimited-content{
+        display: flex;
+        flex-direction: column;
+      
+    }
+    .tittle-section-p{
+        font-size: 15px;
+        margin-left: 6px
+    }
+    .tittle-sections{
+        font-size: 12px;
+    }
+    .pizza-1{
+       height: 276px;
+       width: 330px;
+    }
+    .pizza-1:hover{
+        background-color: none;
+    }
+    .preco-pizza-section, .preco-padrao{
+        margin-right: 6px;
+    }
+    .image-pizza-section{
+        width: 200px;
+        height: 190px;
+        margin-left: 60px;
+    }
+    .pizza-1-1{
+        display: block;
+    }
+    .pizza-personal{
+        display: none;
+    }
+    .coca-cola-personal{
+        width: 80px;
+        height: 200px;
+        margin-left: 120px;
+    }
+    /*Rodapé*/
+
+    .principal-footer{
+        display: flex;
+        flex-direction: column;
+    }
+    .left-side-footer p{
+        text-align: justify;
+        margin-left: 28px;
+       
+    }
+    .image-logo-rodape{
+        margin-left: 130px;
+    }
+    .left-side-footer h3{
+        margin-left: 130px;
+    }
+    .redes-sociais-icons{
+        width: 25px;
+        margin-top: 10px;
+    }
+    .right-side-footer{
+        margin-top: 20px;
+    }
+    /*Pratos prontos*/
+    .Total-content-ajust-pp{
+        height: auto;
+    }
+    /*Editar Prato*/
+
+    .total-div-editPrato{
+        display: flex;
+        flex-direction: column;
+    }
+    .editar-prato-section, .resultado-prato{
+        margin-bottom: 10px;
+        margin-left: 5px;
+        width: 390px;
+    }
+    .form-pratos{
+        display: flex;
+        flex-direction: column;
+    }
+
+    /*Diretórios do cardápio*/
+
+    .ajust-position-mobile{
+       margin-left: 50px;
+    }
+
+    /*Ajustar posição editar prato*/
+    .editar-prato-section-mobile{
+        margin-top: -30px;
+    }
+    .personalize-ajust-mobile{
+        width: 100%;
+        margin-bottom: 10px;
+    }
+    .personal-mobile-add{
+        width: 100%;
+        font-size: 16px;
+    }
+    /*Ajustar carrinho*/
+    .total-content-mobile-car{
+        margin-top: 30px;
+    }
+
+    /*Botão ADD car mobile*/
+    .buttom-add-car{
+        width: 100%;
+    }
+    
+}
+
+/*Novo Layout*/
+.new-layput{
+    
+    background-color:#DCDCDC;
+    width: auto;
+    height: auto;
+    border-bottom-left-radius: 8px;
+    border-bottom-right-radius: 8px;
+    
+   
+}

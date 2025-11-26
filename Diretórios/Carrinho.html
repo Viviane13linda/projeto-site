@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SaborFácil - Página Inicial</title>
+    <link href="\src\Images\Design sem nomcsdcvfe.png" rel="icon">
+    <link rel="stylesheet" href="/STYLES.css">
+</head>
+<body class="Corpo">
+    <div class="ajust-position-tittle">
+        <li>
+            <h1><a href="/INDEX.html" class="tittle-site">SaborFácil</a></h1>
+        </li>
+    </div>
+    <nav class="DirectoriosGeneral">
+        <ul>
+            <div class="conjunt-directorios">
+                <div class="personalize-position-input-text">
+                    <li>
+                        <div class="personalize-input">
+                            <img src="\src\Images\lupa.png" alt="Ícone-searsh" class="image-input-text">
+                            <div class="ajusta-position-input-2" id="barraPesquisa">
+                                <input type="text"
+                                    placeholder="Pesquisar"
+                                    class="input-text" 
+                                >
+                            </div>
+                        </div>
+                    </li>
+                </div>
+                <div class="ajust-position-diretorios">
+                    <li>
+                        <a href="\INDEX.html" class="directorios-links-menu-top ajust-position ajust-position-mobile"><strong>Início</strong></a>
+                    </li>
+                    <li>
+                        <a href="\Diretórios/Cardapio.html" class="directorios-links-menu-top ajust-position"><strong>Cardápio</strong></a>
+                    </li>
+                    <li class="dropdown-pratos">
+                        <a href="" class="directorios-links-menu-top ajust-position"><strong>Pratos</strong>
+                            <!--Div que vai guardar os diretórios ao clicar no link pratos.-->
+                            <div class="dropdows-menu">
+                                <a href="/Diretórios/PratosProntos.html" class="directorios-links-menu-top personalize-position-unity1">Pratos Prontos</a>
+                                <a href="/Diretórios/EditarPrato.html" class="directorios-links-menu-top personalize-position-unity2">Criar Prato</a>
+                            </div>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="/Diretórios/Carrinho.html" class="directorios-links-menu-top ajust-position"><strong>Carrinho</strong>
+                            <img src="\src\Images\rb_82226.png" alt="Car-Image" class="car-image">
+                        </a>
+                    </li>
+                    <li class="dropdown-perfil-li">
+                        <a href="">
+                        <img src="\src\Images\3.png" alt="Perfil-image" class="perfil-image">
+                            <!--Div que vai guardar os diretórios ao clicar no link Perfil.-->
+                            <div class="personaliza-position-dropdown">
+                                <div class="dropdows-menu">
+                                    <a href="/Diretórios/Perfil.html" class="directorios-links-menu-top personalize-position-unity1">Ver Perfil</a>
+                                    <a href="/Diretórios/Configuracoes.html" class="directorios-links-menu-top personalize-position-unity1 ajust-p">Configurações</a>
+                                    <a href="" class="directorios-links-menu-top personalize-position-unity2">Sair</a>
+                                </div>
+                            </div>
+                        </a>
+                    </li>
+                </div>
+            </div>
+        </ul>
+    </nav>
+    <div class="TotalContent total-content-2 Total-content-personalize total-content-mobile-car">
+        <h3 class="tittle-sections">SEU CARRINHO</h3>
+        <div id="carrinho"></div>
+        <div id="carrinhoVazio" style="display: none;">
+            <p>Seu carrinho está vazio. Volte para a página de produtos e adicione itens!</p>
+        </div>
+        <div id="total" class="total">Total: R$ 0,00</div>
+        <input type="text" id="cupomInput" placeholder="Digite o cupom" />
+<button id="apply" onclick="aplicarCupom()">Aplicar Cupom</button>
+<p id="desconto"></p>
+
+        <button onclick="limparCarrinho()">Limpar Carrinho</button>
+        
+    </div>
+
+    <footer>
+        <div class="principal-footer">
+            <div class="left-side-footer">
+                <img src="\src\Images\Design sem nomcsdcvfe.png" alt="Image-Logo_rodapé" class="image-logo-rodape">
+                <h3>SaborFácil ©</h3>
+                <p>
+                    SaborFácil é um restaurante acolhedor que oferece uma culinária 
+                    diversificada e deliciosa a preços justos. Com um cardápio variado, que 
+                    vai de pratos clássicos brasileiros a opções internacionais com um toque moderno, 
+                    o SaborFácil preza pela praticidade e agilidade no atendimento, sem 
+                    abrir mão da qualidade e do sabor dos ingredientes frescos.  
+                </p>
+            </div>
+            <ul class="right-side-footer">
+                <dt><a href="/INDEX.html">Início</a></dt>
+                <dt><a href="/Diretórios/Cardapio.html">Cardápio</a></dt>
+                <dt><a href="/Diretórios/PratosProntos.html">Pratos Prontos</a></dt>
+                <dt><a href="/Diretórios/EditarPrato.html">Criar Prato</a></dt>
+                <dt><a href="/Diretórios/Carrinho.html">Carrinho</a></dt>
+                <dt><a href="/Diretórios/Perfil.html">Ver Perfil</a></dt>
+                <dt><a href="/Diretórios/Configuracoes.html">Configurações</a></dt>
+            </ul>
+            <ul class="right-side-footer">
+                <dt><a href="">Sobre Nós</a></dt>
+                <dt><a href="">Feedback</a></dt>
+                <dt><a href="">Perguntas Frequentes</a></dt>
+                <dt><a href="">Termos de Uso</a></dt>
+                <dt><a href="">Política de Privacidade</a></dt>
+            </ul>
+            <ul class="right-side-footer">
+                <dt><a href="">Segurança</a></dt>
+                <dt><a href="">Acessibilidade</a></dt>
+                <dt><a href="">Trabalhe Conosco</a></dt>
+            </ul>
+            <ul class="Redes-sociais-directorios">
+                <dt><a href="https://www.instagram.com/"><img src="/src/Images/Instagram_icon.png" alt="Instagram icon" class="redes-sociais-icons"></a></dt>
+                <dt><a href="https://x.com/?lang=pt"><img src="/src/Images/X_logo_2023.svg.png" alt="X icon" class="redes-sociais-icons"></a></dt>
+                <dt><a href="https://www.whatsapp.com/?lang=pt_BR"><img src="/src/Images/WhatsApp.svg.png" alt="WhatsApp icon" class="redes-sociais-icons"></a></dt>
+                <dt><a href="https://workspace.google.com/intl/pt-BR/gmail/"><img src="/src/Images/Gmail_icon_(2020).svg.png" alt="Gmail icon" class="redes-sociais-icons"></a></dt>
+            </ul>
+        </div>
+    </footer>
+
+    <script src="/Diretórios/script-carrinho.js"></script>
+</body>
+</html>

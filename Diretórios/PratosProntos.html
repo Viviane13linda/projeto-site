@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cardápio - SaborFácil</title>
+    <link rel="stylesheet" href="\STYLES.css">
+    <link href="\src\Images\Design sem nomcsdcvfe.png" rel="icon">
+</head>
+<body class="Corpo">
+    <div class="ajust-position-tittle">
+        <li>
+            <h1><a href="\INDEX.html" class="tittle-site">SaborFácil</a></h1>
+        </li>
+    </div>
+    <nav class="DirectoriosGeneral">
+        <ul>
+            <div class="conjunt-directorios">
+                <div class="personalize-position-input-text">
+                    <li>
+                        <div class="personalize-input">
+                            <img src="\src\Images\lupa.png" alt="Ícone-searsh" class="image-input-text">
+                            <div class="ajusta-position-input-2">
+                                <input 
+                                    type="text"
+                                    placeholder="Pesquisar"
+                                    class="input-text"
+                                    >
+                            </div>
+                        </div>
+                    </li>
+                </div>
+                <div class="ajust-position-diretorios">
+                    <li>
+                        <a href="/INDEX.html" class="directorios-links-menu-top ajust-position ajust-position-mobile"><strong>Início</strong></a>
+                    </li>
+                    <li>
+                        <a href="/Diretórios/Cardapio.html" class="directorios-links-menu-top ajust-position"><strong>Cardápio</strong></a>
+                    </li>
+                    <li class="dropdown-pratos">
+                        <a href="" class="directorios-links-menu-top ajust-position">
+                            <strong>Pratos</strong>
+                            <!--Div que vai guardar os diretórios ao clicar no link pratos.-->
+                            <div class="dropdows-menu">
+                                <a href="/Diretórios/PratosProntos.html" class="directorios-links-menu-top personalize-position-unity1">Pratos Prontos</a>
+                                <a href="/Diretórios/EditarPrato.html" class="directorios-links-menu-top personalize-position-unity2">Criar Prato</a>
+                            </div>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="/Diretórios/Carrinho.html" class="directorios-links-menu-top ajust-position"><strong>Carrinho</strong>
+                            <img src="/src/Images/rb_82226.png" alt="Car-Image" class="car-image">
+                        </a>
+                    </li>
+                    <li class="dropdown-perfil-li">
+                        <a href="">
+                            <img src="/src/Images/3.png" alt="Perfil-image" class="perfil-image">
+                            <!--Div que vai guardar os diretórios ao clicar no link Perfil.-->
+                            <div class="personaliza-position-dropdown">
+                                <div class="dropdows-menu">
+                                    <a href="/Diretórios/Perfil.html" class="directorios-links-menu-top personalize-position-unity1">Ver Perfil</a>
+                                    <a href="/Diretórios/Configuracoes.html" class="directorios-links-menu-top personalize-position-unity1 ajust-p">Configurações</a>
+                                    <a href="" class="directorios-links-menu-top personalize-position-unity2">Sair</a>
+                                </div>
+                            </div>
+                        </a>
+                    </li>
+                </div>       
+            </div>
+        </ul>
+    </nav>
+    <h2 class="text-introduction">Nossos Pratos</h2>
+    <div class="TotalContent Total-content-ajust-pp">
+        <h3 class="tittle-sections">CARDÁPIO COMPLETO - PRATOS PRONTOS</h3>
+        <div class="delimited-content">
+            <div class="pizza-1">
+                <img src="/src/Images/Lasanha.png" alt="Lasanha" class="image-pizza-section">
+                <div class="new-layput">
+                    <h3 class="preco-padrao"><del>R$ 72,88</del></h3>
+                    <h3 class="tittle-section-p">Lasanha</h3>
+                    <h3 class="preco-pizza-section">R$ 49,00</h3>
+                    <button onclick="adicionarAoCarrinho('Lasanha', 49)" class="buttom-add-car">Adicionar ao Carrinho</button>
+                </div>
+            </div>
+            <div class="pizza-1">
+                <img src="/src/Images/MuitaSalada.png" alt="Prato Vegetariano" class="image-pizza-section">
+                <div class="new-layput">
+                    <h3 class="preco-padrao"><del>R$ 32,10</del></h3>
+                    <h3 class="tittle-section-p">Prato Vegetariano</h3>
+                    <h3 class="preco-pizza-section">R$ 20,00</h3>
+                    <button onclick="adicionarAoCarrinho('Prato Vegetariano', 20)" class="buttom-add-car">Adicionar ao Carrinho</button>
+                </div>
+            </div>
+            <div class="pizza-1">
+                <img src="/src/Images/SaladaComFrutas.png" alt="Salada com Frutas" class="image-pizza-section">
+                <div class="new-layput">
+                    <h3 class="preco-padrao"><del>R$ 35,00</del></h3>
+                    <h3 class="tittle-section-p">Salada com Frutas</h3>
+                    <h3 class="preco-pizza-section">R$ 25,50</h3>
+                    <button onclick="adicionarAoCarrinho('Salada com Frutas', 25,50)" class="buttom-add-car">Adicionar ao Carrinho</button>
+                </div>
+            </div>
+
+            <div class="pizza-1">
+                <img src="/src/Images/Completo.png" alt="Completo" class="image-pizza-section">
+                <div class="new-layput">
+                    <h3 class="preco-padrao"><del>R$ 30,00</del></h3>
+                    <h3 class="tittle-section-p">Completo</h3>
+                    <h3 class="preco-pizza-section">R$ 22,00</h3>
+                    <button onclick="adicionarAoCarrinho('Completo', 22)" class="buttom-add-car">Adicionar ao Carrinho</button>
+                </div>
+            </div>
+        </div>   
+        <div class="delimited-content">
+            <div class="pizza-1">
+                <img src="/src/Images/Onigiri.png" alt="Onigiri" class="image-pizza-section">
+                <div class="new-layput">
+                    <h3 class="preco-padrao"><del>R$ 71,25</del></h3>
+                    <h3 class="tittle-section-p">Onigiri</h3>
+                    <h3 class="preco-pizza-section">R$ 48,50</h3>
+                    <button onclick="adicionarAoCarrinho('Onigiri', 48,50)" class="buttom-add-car">Adicionar ao Carrinho</button>
+                </div>
+            </div>
+            <div class="pizza-1">
+                <img src="/src/Images/MacarronadaPremium.png" alt="Macarronada Premium" class="image-pizza-section">
+                <div class="new-layput">
+                    <h3 class="preco-padrao"><del>R$ 78,99</del></h3>
+                    <h3 class="tittle-section-p">Macarronada Premium</h3>
+                    <h3 class="preco-pizza-section">R$ 44,99</h3>
+                    <button onclick="adicionarAoCarrinho('Macarronada Premium', 44,99)" class="buttom-add-car">Adicionar ao Carrinho</button>
+                </div>
+            </div>
+
+            <div class="pizza-1">
+                <img src="/src/Images/FeijoadaComFarova.png" alt="Macarronada Premium" class="image-pizza-section">
+                <div class="new-layput">
+                    <h3 class="preco-padrao"><del>R$ 34,99</del></h3>
+                    <h3 class="tittle-section-p">Feijoada com Farofa</h3>
+                    <h3 class="preco-pizza-section">R$ 24,40</h3>
+                    <button onclick="adicionarAoCarrinho('Feijoada com Farofa', 24,40)" class="buttom-add-car">Adicionar ao Carrinho</button>
+                </div>
+            </div>
+
+            <div class="pizza-1">
+                <img src="/src/Images/FrangoEmpanadoBatata.png" alt="Macarronada Premium" class="image-pizza-section">
+                <div class="new-layput">
+                    <h3 class="preco-padrao"><del>R$ 40,00</del></h3>
+                    <h3 class="tittle-section-p">Frango Empanado e Batata</h3>
+                    <h3 class="preco-pizza-section">R$ 29,99</h3>
+                    <button onclick="adicionarAoCarrinho('Conjunto Frango Empanado e Batata', 29,99)" class="buttom-add-car">Adicionar ao Carrinho</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <footer>
+        <div class="principal-footer">
+            <div class="left-side-footer">
+                <img src="/src/Images/Design sem nomcsdcvfe.png" alt="Image-Logo_rodapé" class="image-logo-rodape">
+                <h3>SaborFácil ©</h3>
+                <p>
+                    SaborFácil é um restaurante acolhedor que oferece uma culinária 
+                    diversificada e deliciosa a preços justos. Com um cardápio variado, que 
+                    vai de pratos clássicos brasileiros a opções internacionais com um toque moderno, 
+                    o SaborFácil preza pela praticidade e agilidade no atendimento, sem 
+                    abrir mão da qualidade e do sabor dos ingredientes frescos.  
+                </p>
+            </div>
+            <ul class="right-side-footer">
+                <dt><a href="/INDEX.html">Início</a></dt>
+                <dt><a href="/Diretórios/Cardapio.html">Cardápio</a></dt>
+                <dt><a href="/Diretórios/PratosProntos.html">Pratos Prontos</a></dt>
+                <dt><a href="/Diretórios/EditarPrato.html">Criar Prato</a></dt>
+                <dt><a href="/Diretórios/Carrinho.html">Carrinho</a></dt>
+                <dt><a href="/Diretórios/Perfil.html">Ver Perfil</a></dt>
+                <dt><a href="/Diretórios/Configuracoes.html">Configurações</a></dt>
+            </ul>
+            <ul class="right-side-footer">
+                <dt><a href="">Sobre Nós</a></dt>
+                <dt><a href="">Feedback</a></dt>
+                <dt><a href="">Perguntas Frequentes</a></dt>
+                <dt><a href="">Termos de Uso</a></dt>
+                <dt><a href="">Política de Privacidade</a></dt>
+            </ul>
+            <ul class="right-side-footer">
+                <dt><a href="">Segurança</a></dt>
+                <dt><a href="">Acessibilidade</a></dt>
+                <dt><a href="">Trabalhe Conosco</a></dt>
+            </ul>
+            <ul class="Redes-sociais-directorios">
+                <dt><a href="https://www.instagram.com/"><img src="/src/Images/Instagram_icon.png" alt="Instagram icon" class="redes-sociais-icons"></a></dt>
+                <dt><a href="https://x.com/?lang=pt"><img src="/src/Images/X_logo_2023.svg.png" alt="X icon" class="redes-sociais-icons"></a></dt>
+                <dt><a href="https://www.whatsapp.com/?lang=pt_BR"><img src="/src/Images/WhatsApp.svg.png" alt="WhatsApp icon" class="redes-sociais-icons"></a></dt>
+                <dt><a href="https://workspace.google.com/intl/pt-BR/gmail/"><img src="/src/Images/Gmail_icon_(2020).svg.png" alt="Gmail icon" class="redes-sociais-icons"></a></dt>
+            </ul>
+        </div>
+    </footer>
+    
+    <script src="/script-index.js"></script>
+    <script src="/Diretórios/script-carrinho.js"></script>
+</body>
+</html>
+
